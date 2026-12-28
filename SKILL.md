@@ -149,8 +149,11 @@ re-route on the spot.
   It is a small file; you are the query engine, so correlate and summarise
   rather than just quoting lines.
 - **Undated tasks** → Todoist for errands, vault `projects/` for project notes.
-- **Vault content** (project/reference/idea/record) → search the vault by
-  title/backlink/domain tag. Exclude `status: archived|superseded` from
+- **Vault content** (project/reference/idea/record) → the `find` tool of the
+  `mycelium` MCP server, once, with the user's own question; `read` for the rest
+  of a long note. Answer from that: no pull, grep or schema reading first. Only
+  if the tool is missing or fails, search the vault by title/backlink/domain
+  tag. Exclude `status: archived|superseded` from
   default answers (surface if explicitly asked).
 - **Fallback — "did I ever say…"** → `session_search`, Hermes' own search over
   past conversations. This system stores nothing beyond what it filed, so a
