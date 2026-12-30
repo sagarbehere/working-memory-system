@@ -1,5 +1,10 @@
 # Working Memory System
 
+> [!WARNING]
+> **Deprecated (December 2026).** I no longer use or maintain this. I've replaced it with the Mycelium engine, which
+> is private for now: [why, and how the two compare](https://sagar.se/blog/mycelium-engine/). The code stays here as it
+> is, and [the schema for organizing notes](second-brain-schema.md) is still what I use.
+
 A personal second brain you talk to, built on top of
 [Hermes](https://hermes-agent.nousresearch.com/). Send a thought from any
 Hermes chat client; it gets filed. Ask later in plain language; it comes back.
